@@ -35,6 +35,6 @@
 * DELETE /api/tracks/:id - deletes track (user only)
 
 #### Comments
-* GET /api/users/tracks/comments - gets comments for track
-* POST /api/users/tracks/comments - post comment
-* DELETE /api/users/tracks/comments/:id - delete comment
+* GET /api/users/tracks/:id/comments - gets comments for track
+* POST /api/users/tracks/:id/comments - post comment
+* DELETE /api/users/tracks/:id/comments/:id - delete comment
